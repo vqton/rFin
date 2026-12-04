@@ -464,6 +464,6 @@ export checksum, original/supplementary link and authority receipt/status.
 | VFY-M08-008 | Related-party and interest cap rules | CIT/TP official text | Critical |
 | VFY-M08-009 | PIT withholding/finalisation forms and effective schedule | PIT official text/forms | Critical |
 | VFY-M08-010 | FCT method/components/rates and foreign residence evidence | FCT official text | Critical |
-| VFY-M08-011 | Authority-accepted VAT/CIT/PIT/FCT schemas, forms and conditional Article 9(4)(r) transaction-detail dataset | Official tax-authority schema/template, transmission channel and correction/supplement procedure; legal deadline and conditional scope mapped in BR-TAX-023. | Critical |
+| VFY-M08-011 | Authority-accepted VAT/CIT/PIT/FCT schemas, forms and conditional Article 9(4)(r) transaction-detail dataset | Official authority schema/template and transmission/correction procedure; confirm whether the not-yet-named third-party provider supports the required format/channel. Legal deadline and conditional scope are mapped in BR-TAX-023. | Critical |
 | VFY-M08-012 | Quarterly/annual CIT deadlines and form version | Tax administration/authority forms | High |
 

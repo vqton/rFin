@@ -118,8 +118,8 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M03-001 | XML schema, signature, seller status and authority interface | PARTIAL | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; selected provider interface schema, signature verification vectors and seller-status service remain required. | Critical |
-| VFY-M03-002 | Duplicate invoice key and provider amendment/replacement statuses | PARTIAL | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; duplicate-key policy and provider statuses/interface remain open. | Critical |
+| VFY-M03-001 | XML schema, signature, seller status and authority interface | PARTIAL | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; third-party integration is confirmed, but the provider is not named and its interface schema, signature vectors and seller-status service remain required. | Critical |
+| VFY-M03-002 | Duplicate invoice key and provider amendment/replacement statuses | PARTIAL | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; obtain duplicate-key policy and provider statuses/interface from the not-yet-named third-party provider. | Critical |
 | VFY-M03-003 | Three-way match tolerances and approval thresholds | OPEN | Chief accountant/CFO policy | High |
 | VFY-M03-004 | Goods-in-transit recognition | OPEN | Accounting/tax instruments | Critical |
 | VFY-M03-005 | Landed cost, customs duty/import VAT and FX | OPEN | Customs/tax/FX baseline | Critical |
@@ -134,7 +134,7 @@
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
 | VFY-M04-001 | Decree 254/2026 remaining invoice/e-document article mapping | PARTIAL | Official Gazette text confirms Art.43(1), Art.44(1)-(3), and Article 9 timing map in A02 §1.2; review remaining non-timing provisions by workflow. | Critical |
-| VFY-M04-002 | Client-scope approval for conditional Article 9 profiles | PARTIAL | A02 §1.2 maps core trading and general-service cases; chief accountant/product owner must confirm conditional service and industry profiles applicable to the client base. | Critical |
+| VFY-M04-002 | Client-scope approval for conditional Article 9 profiles | PARTIAL | Owner confirmed on 2026-12-04 that baseline client companies are engaged in general trading or provision of services; conditional profiles remain held until a specific client activity and effective profile are approved. | Critical |
 | VFY-M04-003 | Invoice types, symbols and cash-register requirements | OPEN | Official/authority/provider baseline | Critical |
 | VFY-M04-004 | Legal adjustment/replacement/error notice rules | PARTIAL | Circular 91/2026/TT-BTC Art.10(1)(a)-(c), (3), (5)-(7), Art.24(2), effective 01/07/2026, mapped to BR-AR-009/028; business owner validates examples for applicable client profiles. | Critical |
 | VFY-M04-005 | Revenue recognition vs invoice/VAT timing | OPEN | Accounting/VAT instruments | Critical |
@@ -145,7 +145,7 @@
 | VFY-M04-010 | Doubtful debt provision criteria/rates/tax treatment | OPEN | P1 BR-LG-010 and approved policy | Critical |
 | VFY-M04-011 | Promotion/free goods VAT and inventory treatment | OPEN | P1 tax/stock baseline | High |
 | VFY-M04-012 | TT99/TT133 AR mappings | OPEN | Approved chart package | Critical |
-| VFY-M04-013 | Provider protocol, correction statuses, acknowledgements, retry/idempotency and output test vectors | OPEN | Selected provider contract, implementation guide and accepted/rejected/timeout samples; legislation does not define the integrator's vendor-specific protocol. | High |
+| VFY-M04-013 | Third-party provider identity, protocol, correction statuses, acknowledgements, retry/idempotency and output test vectors | OPEN | Third-party integration model confirmed, but provider not yet named. Obtain its contract, implementation guide and accepted/rejected/timeout samples; legislation does not define the integrator's vendor-specific protocol. | High |
 | VFY-M04-014 | Printed invoice/register and control forms | OPEN | Official forms/provider template | High |
 
 ## 9. M05 INV open items
@@ -201,7 +201,7 @@
 | VFY-M08-004 | CIT rate/exemption/30% reduction/loss/deferred tax | OPEN | CIT official text/accounting baseline | Critical |
 | VFY-M08-005 | Related-party/interest cap | OPEN | CIT/transfer-pricing official text | Critical |
 | VFY-M08-006 | PIT and FCT rates/forms | OPEN | PIT/FCT official text/forms | Critical |
-| VFY-M08-007 | Authority export schemas/forms and conditional Article 9(4)(r) transaction-detail dataset | PARTIAL | Decree 254/2026/NĐ-CP Art.9(4)(r), Art.16(3)(a.2), Art.43(1), and Circular 91/2026/TT-BTC Art.10(2) map conditional scope, deadline and correction path; official schema/template and transmission channel remain required. | Critical |
+| VFY-M08-007 | Authority export schemas/forms and conditional Article 9(4)(r) transaction-detail dataset | PARTIAL | Decree 254/2026/NĐ-CP Art.9(4)(r), Art.16(3)(a.2), Art.43(1), and Circular 91/2026/TT-BTC Art.10(2) map conditional scope, deadline and correction path; official schema/template and transmission channel remain required, including confirmation of the not-yet-named third-party provider's support. | Critical |
 
 ## 13. M09 COST open items
 

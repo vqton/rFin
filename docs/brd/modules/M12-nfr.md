@@ -313,7 +313,7 @@ Example:
 |---|---|---|
 | Email/chat/document | Import | Tenant, hash, malware, PII and duplicate |
 | Tax provider/authority | Export/import | Period-effective schema and idempotency |
-| E-invoice/e-document | Import/export | Signature/status/XML/hash [VERIFY] |
+| Third-party e-invoice provider | Import/export | Approved on-premise file/on-demand interface; signature/status/XML/hash; selected-vendor schema and acknowledgements [VERIFY] |
 | Bank | Import/export | Format, checksum, tenant and reconciliation |
 | Backup storage | Local/offsite [VERIFY] | Encryption/checksum/RPO/RTO test |
 | Update package | Offline import | Signed manifest/checksum/rollback |

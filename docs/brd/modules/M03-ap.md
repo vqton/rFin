@@ -517,8 +517,8 @@ Posted invoice cannot be deleted; use reversal/correction or linked credit note.
 
 | ID | Open item | Required evidence | Risk |
 |---|---|---|---|
-| VFY-M03-001 | E-invoice XML schema, signature verification, seller status and authority interface | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; chosen provider's interface schema, signature verification vectors and seller-status service remain required. | Critical |
-| VFY-M03-002 | Duplicate invoice key, current correction statuses and provider amendment/replacement interface | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; duplicate-key policy, provider status values and interface behavior require selected provider specifications. | Critical |
+| VFY-M03-001 | E-invoice XML schema, signature verification, seller status and authority interface | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; third-party integration model is confirmed, but the provider is not yet named and its interface schema, signature vectors and seller-status service remain required. | Critical |
+| VFY-M03-002 | Duplicate invoice key, current correction statuses and provider amendment/replacement interface | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; obtain duplicate-key policy, provider status values and interface behavior from the selected third-party provider. | Critical |
 | VFY-M03-003 | Three-way match tolerances and approval thresholds | Company policy plus accounting baseline | High |
 | VFY-M03-004 | Goods-in-transit recognition and period-end treatment | Accounting/tax instruments | Critical |
 | VFY-M03-005 | Landed-cost allocation basis, rounding and residual | Accounting/tax policy | High |

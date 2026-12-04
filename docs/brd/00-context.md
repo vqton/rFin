@@ -13,6 +13,7 @@
 
 ## 3. Pham vi nghiep vu
 - Nganh muc tieu: thuong mai va dich vu.
+- Owner confirmed 2026-12-04: baseline client companies are engaged in general trading or provision of services. Do not enable Decree 254 Article 9 conditional industry profiles unless a client activity is identified and the profile is approved; those profiles remain conditional, not silently included or excluded.
 - Ngoai pham vi: che do kinh doanh sieu nho; ho kinh doanh; ngan hang; bao hiem; chung khoan.
 - Khong thu hep lua chon quy dinh cua cong ty theo nam tai chinh va hinh thuc kinh doanh cho den khi duoc nguon phap ly xac nhan.
 
@@ -29,6 +30,7 @@
 - Tenancy: mot cong ty khach hang = mot tenancy; mot nhan vien xu ly khoang 10 cong ty.
 - Go-live: 01/01/2028.
 - Benchmarks: MISA AMIS; MISA SME; Fast Accounting; Fast Business Online; Bravo ERP; va cac san pham khac neu duoc cung cap.
+- Owner confirmed 2026-12-04: rFin integrates with a third-party e-invoice provider and is not itself the regulated service provider under the current scope. Provider identity, contract and technical interface remain [VERIFY].
 
 ## 6. Nguyen tac viet yeu cau
 - Moi requirement co ID BR-<MODULE>-nnn, cau lenh MUST/SHOULD/COULD, rationale, legal source, priority, acceptance criteria va dependencies.
