@@ -118,8 +118,8 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M03-001 | XML schema, signature, seller status and authority interface | OPEN | E-invoice baseline and technical format | Critical |
-| VFY-M03-002 | Duplicate invoice key and amendment/replacement rules | OPEN | P1 legal text | Critical |
+| VFY-M03-001 | XML schema, signature, seller status and authority interface | PARTIAL | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; selected provider interface schema, signature verification vectors and seller-status service remain required. | Critical |
+| VFY-M03-002 | Duplicate invoice key and provider amendment/replacement statuses | PARTIAL | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; duplicate-key policy and provider statuses/interface remain open. | Critical |
 | VFY-M03-003 | Three-way match tolerances and approval thresholds | OPEN | Chief accountant/CFO policy | High |
 | VFY-M03-004 | Goods-in-transit recognition | OPEN | Accounting/tax instruments | Critical |
 | VFY-M03-005 | Landed cost, customs duty/import VAT and FX | OPEN | Customs/tax/FX baseline | Critical |
@@ -133,17 +133,20 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M04-001 | Decree 254/2026 articles, clauses, effective date and transition | OPEN | Named PDF is present but scan-only; supply searchable official text and implementation guidance | Critical |
-| VFY-M04-002 | Output invoice timing and issuance deadline | OPEN | Decree 254/2026 searchable text and approved examples | Critical |
+| VFY-M04-001 | Decree 254/2026 remaining invoice/e-document article mapping | PARTIAL | Official Gazette text confirms Art.43(1), Art.44(1)-(3), and Article 9 timing map in A02 §1.2; review remaining non-timing provisions by workflow. | Critical |
+| VFY-M04-002 | Client-scope approval for conditional Article 9 profiles | PARTIAL | A02 §1.2 maps core trading and general-service cases; chief accountant/product owner must confirm conditional service and industry profiles applicable to the client base. | Critical |
 | VFY-M04-003 | Invoice types, symbols and cash-register requirements | OPEN | Official/authority/provider baseline | Critical |
-| VFY-M04-004 | Adjustment/replacement/error notice process | OPEN | Decree 254/2026 searchable text and provider rules | Critical |
+| VFY-M04-004 | Legal adjustment/replacement/error notice rules | PARTIAL | Circular 91/2026/TT-BTC Art.10(1)(a)-(c), (3), (5)-(7), Art.24(2), effective 01/07/2026, mapped to BR-AR-009/028; business owner validates examples for applicable client profiles. | Critical |
 | VFY-M04-005 | Revenue recognition vs invoice/VAT timing | OPEN | Accounting/VAT instruments | Critical |
-| VFY-M04-006 | Agency sales principal/agent treatment | OPEN | Contract/tax/accounting baseline | Critical |
-| VFY-M04-007 | Deposit recognition/application and VAT timing | OPEN | Accounting/tax baseline | High |
-| VFY-M04-008 | Credit limit, aging bands and approval thresholds | OPEN | CFO/chief accountant policy | High |
-| VFY-M04-009 | Doubtful debt provision criteria/rates/tax treatment | OPEN | P1 BR-LG-010 and approved policy | Critical |
-| VFY-M04-010 | Provider retry/idempotency and printed output forms | OPEN | Provider technical and output specs | High |
-| VFY-M04-011 | TT99/TT133 AR mappings | OPEN | Approved chart package | Critical |
+| VFY-M04-006 | Cash-register invoice provider and fiscal device requirements | OPEN | Decree 254/2026 and selected provider/device technical specification | High |
+| VFY-M04-007 | Agency sales principal/agent treatment | OPEN | Contract/tax/accounting baseline | Critical |
+| VFY-M04-008 | Deposit recognition/application and VAT timing | OPEN | Accounting/tax baseline | High |
+| VFY-M04-009 | Credit limit, aging bands and approval thresholds | OPEN | CFO/chief accountant policy | High |
+| VFY-M04-010 | Doubtful debt provision criteria/rates/tax treatment | OPEN | P1 BR-LG-010 and approved policy | Critical |
+| VFY-M04-011 | Promotion/free goods VAT and inventory treatment | OPEN | P1 tax/stock baseline | High |
+| VFY-M04-012 | TT99/TT133 AR mappings | OPEN | Approved chart package | Critical |
+| VFY-M04-013 | Provider protocol, correction statuses, acknowledgements, retry/idempotency and output test vectors | OPEN | Selected provider contract, implementation guide and accepted/rejected/timeout samples; legislation does not define the integrator's vendor-specific protocol. | High |
+| VFY-M04-014 | Printed invoice/register and control forms | OPEN | Official forms/provider template | High |
 
 ## 9. M05 INV open items
 
@@ -198,7 +201,7 @@
 | VFY-M08-004 | CIT rate/exemption/30% reduction/loss/deferred tax | OPEN | CIT official text/accounting baseline | Critical |
 | VFY-M08-005 | Related-party/interest cap | OPEN | CIT/transfer-pricing official text | Critical |
 | VFY-M08-006 | PIT and FCT rates/forms | OPEN | PIT/FCT official text/forms | Critical |
-| VFY-M08-007 | Authority export schemas and form versions | OPEN | Tax authority technical baseline | Critical |
+| VFY-M08-007 | Authority export schemas/forms and conditional Article 9(4)(r) transaction-detail dataset | PARTIAL | Decree 254/2026/NĐ-CP Art.9(4)(r), Art.16(3)(a.2), Art.43(1), and Circular 91/2026/TT-BTC Art.10(2) map conditional scope, deadline and correction path; official schema/template and transmission channel remain required. | Critical |
 
 ## 13. M09 COST open items
 
@@ -283,8 +286,8 @@
 | VFY-A02-001 | Circular 133 original source completeness | CLOSED | Five parts cover consecutive Gazette pairs 1099+1100 through 1107+1108; see A02. Amendments/current status remain separately tracked below. | High |
 | VFY-A02-002 | TT133 amendments, eligibility and current status | OPEN | Supply official amendments/replacements and SME classification basis; do not assume original 2016 text is the full current baseline. | Critical |
 | VFY-A02-003 | Consolidated Accounting Law text | PARTIAL | 41/VBHN-VPQH dated 16 March 2026 is text-searchable; supply delegated implementation rules and separate e-transactions text. | High |
-| VFY-A02-004 | Decree 254 body and article verification | PARTIAL | Searchable signed Official Gazette PDF located (Công báo 402, 16 July 2026; 55 pages); article-level citation and effective-date review remains. See A02 source inventory. | Critical |
-| VFY-A02-005 | Circular 91 identity and article verification | PARTIAL | Searchable signed Official Gazette PDF located (Công báo 464, 8 August 2026; 97 pages); article-level citation review remains. See A02 source inventory. | High |
+| VFY-A02-004 | Decree 254 body and article verification | PARTIAL | Official Gazette text confirms Art.43(1) effective 01/07/2026, Art.43(2) repeals listed prior provisions, and Art.44(1)-(3) transitions; Art.9 invoice timing is identified. Detailed in-scope transaction mapping remains open; see A02 §§1.1-3. | Critical |
+| VFY-A02-005 | Circular 91 identity and article verification | PARTIAL | Official Gazette text confirms Art.25(1) effective 01/07/2026, Art.25(2) repeals listed prior instruments, and Art.24(1)-(2) transition rules; see A02 §§1.1-3. Broader article-to-requirement mapping remains open. | High |
 | VFY-A02-006 | Accounting service eligibility and conflict controls | PARTIAL | Accounting Law Articles 56, 59-61, 67-68 located; implement provider eligibility, contract, professional responsibility and conflict checks; delegated rules remain. | Critical |
 | VFY-A02-007 | Accounting-record retention | PARTIAL | Accounting Law Article 41 periods and archive timing located; implement classes and obtain delegated archive/destruction rules; personal-data rules remain. | Critical |
 | VFY-A02-008 | AML applicability to accounting service firms | OPEN | None of the newly supplied readable texts establishes the AML duties; supply AML law and implementing rules. | Critical |
