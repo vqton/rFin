@@ -37,6 +37,6 @@
 | docs/brd/open-items.md | M13 Migration and Cutover | 0.1 | 2026-12-04 | Draft |
 | docs/brd/audits/A01-tt99-source-audit.md | Audit A01 - Circular 99 source audit | 0.2 | 2026-12-04 | Draft |
 | docs/brd/open-items.md | Audit A01 - Circular 99 source audit | 0.2 | 2026-12-04 | Draft |
-| docs/brd/audits/A02-new-source-review.md | Audit A02 - Newly supplied legal texts | 0.1 | 2026-12-04 | Draft |
-| docs/brd/open-items.md | Audit A02 - Newly supplied legal texts | 0.1 | 2026-12-04 | Draft |
+| docs/brd/audits/A02-new-source-review.md | Audit A02 - Newly supplied legal texts | 0.4 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | Audit A02 - Newly supplied legal texts | 0.4 | 2026-12-04 | Draft |
 

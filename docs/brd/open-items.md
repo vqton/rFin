@@ -283,8 +283,8 @@
 | VFY-A02-001 | Circular 133 original source completeness | CLOSED | Five parts cover consecutive Gazette pairs 1099+1100 through 1107+1108; see A02. Amendments/current status remain separately tracked below. | High |
 | VFY-A02-002 | TT133 amendments, eligibility and current status | OPEN | Supply official amendments/replacements and SME classification basis; do not assume original 2016 text is the full current baseline. | Critical |
 | VFY-A02-003 | Consolidated Accounting Law text | PARTIAL | 41/VBHN-VPQH dated 16 March 2026 is text-searchable; supply delegated implementation rules and separate e-transactions text. | High |
-| VFY-A02-004 | Decree 254 body and article verification | OPEN | Signed PDF is image-only in this workspace; supply text-searchable official copy/OCR with page references. | Critical |
-| VFY-A02-005 | Circular 91 identity and body | OPEN | Signed PDF is image-only; supply searchable official title/body so scope and BRD mapping can be established. | High |
+| VFY-A02-004 | Decree 254 body and article verification | PARTIAL | Searchable signed Official Gazette PDF located (Công báo 402, 16 July 2026; 55 pages); article-level citation and effective-date review remains. See A02 source inventory. | Critical |
+| VFY-A02-005 | Circular 91 identity and article verification | PARTIAL | Searchable signed Official Gazette PDF located (Công báo 464, 8 August 2026; 97 pages); article-level citation review remains. See A02 source inventory. | High |
 | VFY-A02-006 | Accounting service eligibility and conflict controls | PARTIAL | Accounting Law Articles 56, 59-61, 67-68 located; implement provider eligibility, contract, professional responsibility and conflict checks; delegated rules remain. | Critical |
 | VFY-A02-007 | Accounting-record retention | PARTIAL | Accounting Law Article 41 periods and archive timing located; implement classes and obtain delegated archive/destruction rules; personal-data rules remain. | Critical |
 | VFY-A02-008 | AML applicability to accounting service firms | OPEN | None of the newly supplied readable texts establishes the AML duties; supply AML law and implementing rules. | Critical |
