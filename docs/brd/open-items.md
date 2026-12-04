@@ -224,3 +224,42 @@
 | VFY-M10-006 | Signatures/e-signature/approval date | OPEN | P1 BR-LG-006 official text | Critical |
 | VFY-M10-007 | Formula editor, reopen window and authority export | OPEN | CFO/accounting/tax authority policy | High |
 
+## 15. M11 PRACTICE open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M11-001 | Accounting service conditions and engagement scope | OPEN | P1 BR-LG-018 official text | Critical |
+| VFY-M11-002 | AML scope/UBO/reporting/recordkeeping | OPEN | P1 BR-LG-019 official text | Critical |
+| VFY-M11-003 | Client approver/e-signature validity | OPEN | P1 BR-LG-006 official text | High |
+| VFY-M11-004 | Email/chat and document personal-data retention | OPEN | P1 BR-LG-020/022 text | High |
+| VFY-M11-005 | Per-client statutory deadline and 90-day entity rules | OPEN | P1 BR-LG-007/024 official text | Critical |
+| VFY-M11-006 | Staff offboarding revocation/reassignment SLA | OPEN | Company security/HR policy | High |
+| VFY-M11-007 | Full client exit export/retention/deletion | OPEN | Contract/accounting/tax/data text | Critical |
+| VFY-M11-008 | AML provider integration and record format | OPEN | Compliance/provider technical baseline | High |
+| VFY-M11-009 | 10-client staff capacity thresholds | OPEN | Pilot data and CFO approval | Medium |
+
+## 16. M12 NFR open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M12-001 | Circular 99 Article 28 exact text/effective date | OPEN | Official Circular 99/2025 text | Critical |
+| VFY-M12-002 | RPO/RTO/backup restore-test frequency | OPEN | CFO/security/operations policy | Critical |
+| VFY-M12-003 | Encryption/key/MFA/security standards | OPEN | P1 security/data text and approved standard | Critical |
+| VFY-M12-004 | PII retention/destruction/legal hold | OPEN | P1 personal-data/archiving text | Critical |
+| VFY-M12-005 | E-signature validity and audit | OPEN | P1 BR-LG-006 official text | Critical |
+| VFY-M12-006 | Performance/concurrency benchmark volumes | OPEN | Pilot/architecture/SLA approval | High |
+| VFY-M12-007 | Vietnamese locale and VND rounding | OPEN | UI/accounting/tax specification | High |
+| VFY-M12-008 | Offline update signing/rollback/licensing/support | OPEN | Release/security/vendor contract | Critical |
+
+## 17. M13 MIG open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M13-001 | Circular 99/2025 Article 29 and effective mapping | OPEN | Official Circular 99/2025 text | Critical |
+| VFY-M13-002 | Historical Circular 200→99 mapping table | OPEN | Approved historical mapping baseline | Critical |
+| VFY-M13-003 | 133↔99 legal/accounting/tax switch | OPEN | TT133/TT99 official transition text | Critical |
+| VFY-M13-004 | Opening balance/subledger/cutoff requirements | OPEN | P1 accounting baseline/company policy | Critical |
+| VFY-M13-005 | File format/schema/number/date conventions | OPEN | Source/target technical spec | High |
+| VFY-M13-006 | Parallel-run/tolerance/cutover/rollback thresholds | OPEN | CFO/chief accountant/pilot policy | Critical |
+| VFY-M13-007 | UAT/training/sign-off authority | OPEN | Project/QA/company policy | High |
+

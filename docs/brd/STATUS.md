@@ -29,4 +29,10 @@
 | docs/brd/open-items.md | M09 Cost Management | 0.1 | 2026-12-04 | Draft |
 | docs/brd/modules/M10-close.md | M10 Close and Financial Statements | 0.1 | 2026-12-04 | Draft |
 | docs/brd/open-items.md | M10 Close | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M11-practice.md | M11 Practice Operations | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M11 Practice Operations | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M12-nfr.md | M12 NFR and System Requirements | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M12 NFR and System Requirements | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M13-mig.md | M13 Migration and Cutover | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M13 Migration and Cutover | 0.1 | 2026-12-04 | Draft |
 
