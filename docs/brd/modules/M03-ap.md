@@ -511,13 +511,14 @@ Posted invoice cannot be deleted; use reversal/correction or linked credit note.
 | BR-AP-028 | rFin MUST block posting in locked period. | Period control. | P1 BR-LG-024 | P0 | Given period closed; When invoice 2028-01-31 posted; Then locked-period rejection. | M01 |
 | BR-AP-029 | rFin MUST support reopened-period correction with original snapshot. | Amendment audit. | P1 BR-LG-022/024 | P0 | Given reopened invoice; When corrected; Then original, amendment and approver remain. | BR-AP-027/28 |
 | BR-AP-030 | rFin MUST export XML-to-AP and VAT control totals. | Return reconciliation. | P1 BR-LG-022 [VERIFY] | P1 | Given 100 invoices; When export; Then source count/total/line VAT total reconcile to AP/VAT report. | BR-AP-004/024 |
+| BR-AP-031 | rFin MUST preserve the correction chain when a supplier replaces a historical invoice. | Prevent duplicate or unsupported input-VAT treatment across invoice-rule transitions. | Circular 91/2026/TT-BTC Art.24(2), effective 01/07/2026; Decree 254/2026/NĐ-CP Art.43(1) | P0 | Given one supplier invoice and its replacement plus written agreement; When the replacement is imported; Then the original, agreement, replacement, issue date and applicable transition path are linked, the prescribed replacement reference text is preserved where required, and the original is not counted again in AP/VAT totals. | BR-AP-004/008/024 |
 
 ## 12. Open questions and [VERIFY] items
 
 | ID | Open item | Required evidence | Risk |
 |---|---|---|---|
-| VFY-M03-001 | E-invoice XML schema, signature verification, seller status and authority interface | Approved baseline and technical format | Critical |
-| VFY-M03-002 | Duplicate invoice key and amendment/replacement rules | P1 legal text and e-invoice rules | Critical |
+| VFY-M03-001 | E-invoice XML schema, signature verification, seller status and authority interface | Circular 91/2026/TT-BTC Art.3-4 confirms XML invoice structure and identifiers; chosen provider's interface schema, signature verification vectors and seller-status service remain required. | Critical |
+| VFY-M03-002 | Duplicate invoice key, current correction statuses and provider amendment/replacement interface | Circular 91/2026/TT-BTC Art.10(1)-(7), Art.24(2), effective 01/07/2026, maps current correction branches and specified historical chains; duplicate-key policy, provider status values and interface behavior require selected provider specifications. | Critical |
 | VFY-M03-003 | Three-way match tolerances and approval thresholds | Company policy plus accounting baseline | High |
 | VFY-M03-004 | Goods-in-transit recognition and period-end treatment | Accounting/tax instruments | Critical |
 | VFY-M03-005 | Landed-cost allocation basis, rounding and residual | Accounting/tax policy | High |

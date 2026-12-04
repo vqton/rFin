@@ -25,3 +25,5 @@ Cargo.lock
 
 # rustc internal compiler error stack traces in PWD
 rustc-ice-*.txt
+
+docs/
