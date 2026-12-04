@@ -188,3 +188,39 @@
 | VFY-M07-008 | Employee PII minimisation, encryption and retention | OPEN | P1 BR-LG-020/021 approved text | Critical |
 | VFY-M07-009 | Payslip/finalisation/insurance printed forms | OPEN | Official forms and company template | High |
 
+## 12. M08 TAX open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M08-001 | VAT credit/direct, rates 0/5/8/10, exempt/non-declarable and effective dates | OPEN | Official VAT text/amendments | Critical |
+| VFY-M08-002 | 8% to 10% boundary at 01/01/2027 exact scope | OPEN | Official VAT text/article/clause | Critical |
+| VFY-M08-003 | Mixed-use apportionment/refund/supplementary procedure | OPEN | VAT and tax administration text | Critical |
+| VFY-M08-004 | CIT rate/exemption/30% reduction/loss/deferred tax | OPEN | CIT official text/accounting baseline | Critical |
+| VFY-M08-005 | Related-party/interest cap | OPEN | CIT/transfer-pricing official text | Critical |
+| VFY-M08-006 | PIT and FCT rates/forms | OPEN | PIT/FCT official text/forms | Critical |
+| VFY-M08-007 | Authority export schemas and form versions | OPEN | Tax authority technical baseline | Critical |
+
+## 13. M09 COST open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M09-001 | Cost centre/project account and period mapping | OPEN | Accounting baseline/company policy | Critical |
+| VFY-M09-002 | WIP recognition/release/completion basis | OPEN | Accounting/tax instruments | Critical |
+| VFY-M09-003 | Overhead allocation basis/residual/rounding | OPEN | CFO/chief accountant policy | High |
+| VFY-M09-004 | Contract profitability/completion/forecast basis | OPEN | Accounting/contract/tax baseline | Critical |
+| VFY-M09-005 | Trading margin net revenue/COGS definitions | OPEN | Management/VAT/GL policy | High |
+| VFY-M09-006 | Budget ownership/revision/approval | OPEN | CFO/company policy | High |
+| VFY-M09-007 | Cost-to-GL and tax mapping | OPEN | P1 GL/TAX baseline | Critical |
+
+## 14. M10 CLOSE open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M10-001 | 90-day annual filing deadline by entity type | OPEN | Official accounting/tax text/entity types | Critical |
+| VFY-M10-002 | Close checklist statutory dependencies/reconciliations | OPEN | P1 accounting/tax baseline | Critical |
+| VFY-M10-003 | FX/accrual/provision accounting and tax treatment | OPEN | P1 accounting/tax/FX text | Critical |
+| VFY-M10-004 | Financial statement forms/direct-indirect cash flow mapping | OPEN | Official TT99/TT133 format baseline | Critical |
+| VFY-M10-005 | Comparative restatement for regime change | OPEN | P1 transition text | Critical |
+| VFY-M10-006 | Signatures/e-signature/approval date | OPEN | P1 BR-LG-006 official text | Critical |
+| VFY-M10-007 | Formula editor, reopen window and authority export | OPEN | CFO/accounting/tax authority policy | High |
+

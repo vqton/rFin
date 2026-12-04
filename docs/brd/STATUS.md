@@ -23,4 +23,10 @@
 | docs/brd/open-items.md | M06 Fixed Assets | 0.1 | 2026-12-04 | Draft |
 | docs/brd/modules/M07-pay.md | M07 Payroll | 0.1 | 2026-12-04 | Draft |
 | docs/brd/open-items.md | M07 Payroll | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M08-tax.md | M08 Tax | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M08 Tax | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M09-cost.md | M09 Cost Management | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M09 Cost Management | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M10-close.md | M10 Close and Financial Statements | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M10 Close | 0.1 | 2026-12-04 | Draft |
 
