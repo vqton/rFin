@@ -7,15 +7,15 @@
 - **Hanh dong hoan tat:** San pham chinh thuc la rFin. Ten doanh nghiep dich vu ke toan van con o muc target va can xac nhan rieng.
 
 ## VERIFY-P0-001
-- **Noi dung:** Thong tu 99/2025 va Thong tu 133/2016 chua duoc attach va tham chieu nghiem trong.
-- **Trang thai:** OPEN
-- **Can giai quyet bang:** Ban van ban hanh chinh co ngay hieu luc va phu luc.
+- **Noi dung:** TT99/2025 va TT133/2016 base texts are attached; amendment/current-status and transition evidence is not complete.
+- **Trang thai:** PARTIAL
+- **Can giai quyet bang:** TT99/2025 source check is recorded in Audit A01; original TT133/2016 text is checked in Audit A02; still require TT133 amendments/current status, SME eligibility basis and approved transition mapping.
 - **Hanh dong tam thoi:** Khong viet requirement khoi luong phap ly chi tiet.
 
 ## VERIFY-P0-002
 - **Noi dung:** Ngay hieu luc cua cac regime, quy dinh chuyen doi va cach xu ly giao dich gan moc thay doi chua duoc xac nhan.
-- **Trang thai:** OPEN
-- **Can giai quyet bang:** Van ban phap ly va baseline da xac minh.
+- **Trang thai:** PARTIAL
+- **Can giai quyet bang:** TT99 effective date and specified transitions verified in Audit A01; TT133 and transaction-specific tax/accounting boundaries remain open.
 - **Hanh dong tam thoi:** Mieng config theo ngay va tranh hard-code.
 
 ## OPEN-P0-003
@@ -34,7 +34,7 @@
 
 | Rank | ID | Risk | [VERIFY] item | Required legal text / evidence | Deliverable blocker |
 |---:|---|---|---|---|---|
-| 1 | VFY-P1-001 | Critical | Regime, effective date and replacement of TT99/2025 va TT133/2016 | Ban hanh chinh, dieu/khoan ap dung, ngay hieu luc, phu luc/account mapping. | Block all accounting module requirements BR-LG-001/002. |
+| 1 | VFY-P1-001 | Critical | Regime eligibility, effective date and replacement of TT99/2025 va TT133/2016 | TT99 checked in A01; original TT133 scope/effective date checked in A02; still require TT133 amendments/current status, SME classification basis and approved account/transition mapping. | Block final BR-LG-001/002 regime matrix. |
 | 2 | VFY-P1-002 | Critical | VAT and CIT rules with rates, thresholds, tax dates, account and return mappings | Luat/Nghi dinh/Thong tu hien hanh trong baseline, phu luc va effective date. | Block VAT/CIT postings, forms and reconciliation. |
 | 3 | VFY-P1-003 | Critical | E-invoice/e-documents and tax authority status integration scope | Van ban hien hanh ve hoa don dien tu; dinh dang, XML/PDF, chu ky, luu tru va status. | Block P1 evidence and AR/AP invoice posting. |
 | 4 | VFY-P1-004 | Critical | Tax administration deadlines and filing/amendment rules | Luat quan ly thue; quy dinh nop tra so khai; muc phat va han [VERIFY]. | Block tax calendar and submission workflow. |
@@ -42,10 +42,10 @@
 | 6 | VFY-P1-006 | High | Foreign contractor tax and special sales tax applicability | Baseline instrument and article for each tax component and effective date. | Block transaction tax determination. |
 | 7 | VFY-P1-007 | High | Payroll/PIT/social insurance rates and caps | Luat va phu luc ngay hieu luc cho PIT, bao hiem, muc dong va khau tru. | Block payroll calculations and GL. |
 | 8 | VFY-P1-008 | High | Fixed asset and FX mapping | Accounting standards/articles, tax rules, effective dates and source of FX. | Block asset/FX modules and close. |
-| 9 | VFY-P1-009 | High | Accounting service business conditions and AML scope | Legal instruments for service conditions, KYC/UBO/recordkeeping/suspicious reporting. | Block onboarding and client risk controls. |
+| 9 | VFY-P1-009 | High | Accounting service business conditions and AML scope | Accounting Law Articles 56, 59-68 checked in A02; delegated licensing/insurance rules and separate AML instruments remain required. | Block onboarding and client risk controls. |
 | 10 | VFY-P1-010 | Medium | Related-party and disclosure obligations | Accounting/tax instruments, applicability and disclosure thresholds. | Block related-party module. |
 | 11 | VFY-P1-011 | Medium | E-signature/e-transaction legal validity | Instrument on certificate, signature, timestamp and verification. | Block e-signature integration. |
-| 12 | VFY-P1-012 | Medium | Historical transition and repealed texts | Danh sach van ban thay the va quy tac chuyen doi, chi dung cho lich su. | Block migration and opening balances. |
+| 12 | VFY-P1-012 | Medium | Historical transition and repealed texts | TT99/TT133 original texts checked in A01/A02; amendments/current status and approved historical account mappings remain. | Block migration and opening balances. |
 
 ## 2. Change calendar for next 18 months
 
@@ -89,8 +89,8 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M01-001 | TT99/2025 and TT133/2016 effective articles, clauses and mapping | OPEN | Official legal text and effective-date baseline | Critical |
-| VFY-M01-002 | Circular 99 internal accounting policy document for account/policy changes | OPEN | Exact document name, article and clause | Critical |
+| VFY-M01-001 | TT99/2025 and TT133/2016 effective articles, clauses and mapping | PARTIAL | TT99 Articles 31(1)-(3) and original TT133 Articles 1-3/93 checked in A01/A02; amendments, current status, SME eligibility and approved mappings remain | Critical |
+| VFY-M01-002 | Circular 99 policy-document requirements by change type | PARTIAL | Account changes: TT99 Article 11(2) confirmed; voucher/book/report-form changes: Articles 9(2), 12(2), 18(1)-(2) require separate acceptance controls in Audit A01 | Critical |
 | VFY-M01-003 | Chart of accounts and custom-account control | OPEN | Approved chart packages for TT99 and TT133 | Critical |
 | VFY-M01-004 | Fiscal year and period configuration | OPEN | Legal/company policy | High |
 | VFY-M01-005 | Foreign-currency accounting and translation to VND | OPEN | Accounting and tax instruments | Critical |
@@ -133,10 +133,10 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M04-001 | Decree 254/2026 articles, clauses, effective date and transition | OPEN | Official text and implementation guidance | Critical |
-| VFY-M04-002 | Output invoice timing and issuance deadline | OPEN | Decree 254/2026 and approved examples | Critical |
+| VFY-M04-001 | Decree 254/2026 articles, clauses, effective date and transition | OPEN | Named PDF is present but scan-only; supply searchable official text and implementation guidance | Critical |
+| VFY-M04-002 | Output invoice timing and issuance deadline | OPEN | Decree 254/2026 searchable text and approved examples | Critical |
 | VFY-M04-003 | Invoice types, symbols and cash-register requirements | OPEN | Official/authority/provider baseline | Critical |
-| VFY-M04-004 | Adjustment/replacement/error notice process | OPEN | Decree 254/2026 and provider rules | Critical |
+| VFY-M04-004 | Adjustment/replacement/error notice process | OPEN | Decree 254/2026 searchable text and provider rules | Critical |
 | VFY-M04-005 | Revenue recognition vs invoice/VAT timing | OPEN | Accounting/VAT instruments | Critical |
 | VFY-M04-006 | Agency sales principal/agent treatment | OPEN | Contract/tax/accounting baseline | Critical |
 | VFY-M04-007 | Deposit recognition/application and VAT timing | OPEN | Accounting/tax baseline | High |
@@ -216,11 +216,11 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M10-001 | 90-day annual filing deadline by entity type | OPEN | Official accounting/tax text/entity types | Critical |
+| VFY-M10-001 | 90-day annual financial-statement filing deadline | CLOSED | TT99 Article 25 confirms 90 days from fiscal-year end; tax returns and other-law exceptions remain separate | Critical |
 | VFY-M10-002 | Close checklist statutory dependencies/reconciliations | OPEN | P1 accounting/tax baseline | Critical |
 | VFY-M10-003 | FX/accrual/provision accounting and tax treatment | OPEN | P1 accounting/tax/FX text | Critical |
 | VFY-M10-004 | Financial statement forms/direct-indirect cash flow mapping | OPEN | Official TT99/TT133 format baseline | Critical |
-| VFY-M10-005 | Comparative restatement for regime change | OPEN | P1 transition text | Critical |
+| VFY-M10-005 | Comparative restatement for regime change | PARTIAL | TT99 Article 31(3) confirms restatement and note disclosure for its eligible adopters; TT133 transition text remains required | Critical |
 | VFY-M10-006 | Signatures/e-signature/approval date | OPEN | P1 BR-LG-006 official text | Critical |
 | VFY-M10-007 | Formula editor, reopen window and authority export | OPEN | CFO/accounting/tax authority policy | High |
 
@@ -228,11 +228,11 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M11-001 | Accounting service conditions and engagement scope | OPEN | P1 BR-LG-018 official text | Critical |
+| VFY-M11-001 | Accounting service conditions and engagement scope | PARTIAL | Accounting Law Articles 56, 59-61, 67-68 checked in A02; delegated licensing/insurance rules and product acceptance controls remain | Critical |
 | VFY-M11-002 | AML scope/UBO/reporting/recordkeeping | OPEN | P1 BR-LG-019 official text | Critical |
 | VFY-M11-003 | Client approver/e-signature validity | OPEN | P1 BR-LG-006 official text | High |
 | VFY-M11-004 | Email/chat and document personal-data retention | OPEN | P1 BR-LG-020/022 text | High |
-| VFY-M11-005 | Per-client statutory deadline and 90-day entity rules | OPEN | P1 BR-LG-007/024 official text | Critical |
+| VFY-M11-005 | Per-client statutory deadlines | PARTIAL | TT99 Article 25 confirms annual financial statements at 90 days; tax and other entity-specific deadlines remain open | Critical |
 | VFY-M11-006 | Staff offboarding revocation/reassignment SLA | OPEN | Company security/HR policy | High |
 | VFY-M11-007 | Full client exit export/retention/deletion | OPEN | Contract/accounting/tax/data text | Critical |
 | VFY-M11-008 | AML provider integration and record format | OPEN | Compliance/provider technical baseline | High |
@@ -242,11 +242,11 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M12-001 | Circular 99 Article 28 exact text/effective date | OPEN | Official Circular 99/2025 text | Critical |
+| VFY-M12-001 | Circular 99 Article 28 exact text/effective date | CLOSED | TT99 Article 28(1)(a)-(f), (2); see scope and coverage gaps in Audit A01 | Critical |
 | VFY-M12-002 | RPO/RTO/backup restore-test frequency | OPEN | CFO/security/operations policy | Critical |
 | VFY-M12-003 | Encryption/key/MFA/security standards | OPEN | P1 security/data text and approved standard | Critical |
-| VFY-M12-004 | PII retention/destruction/legal hold | OPEN | P1 personal-data/archiving text | Critical |
-| VFY-M12-005 | E-signature validity and audit | OPEN | P1 BR-LG-006 official text | Critical |
+| VFY-M12-004 | Accounting and personal-data retention/destruction/legal hold | PARTIAL | Accounting Law Article 41 checked in A02; delegated archive rules and personal-data retention/destruction instruments remain | Critical |
+| VFY-M12-005 | E-signature validity and audit | PARTIAL | Accounting Law Article 19(4) requires electronic signature or confirmation on electronic accounting documents; e-transactions validity rules remain | Critical |
 | VFY-M12-006 | Performance/concurrency benchmark volumes | OPEN | Pilot/architecture/SLA approval | High |
 | VFY-M12-007 | Vietnamese locale and VND rounding | OPEN | UI/accounting/tax specification | High |
 | VFY-M12-008 | Offline update signing/rollback/licensing/support | OPEN | Release/security/vendor contract | Critical |
@@ -255,11 +255,37 @@
 
 | ID | Topic | Status | Required decision/evidence | Risk |
 |---|---|---|---|---|
-| VFY-M13-001 | Circular 99/2025 Article 29 and effective mapping | OPEN | Official Circular 99/2025 text | Critical |
+| VFY-M13-001 | Circular 99/2025 Article 29 balance-conversion text | CLOSED | TT99 Article 29(1)-(2); enumerated conversions are recorded in Audit A01; not a universal account map | Critical |
 | VFY-M13-002 | Historical Circular 200→99 mapping table | OPEN | Approved historical mapping baseline | Critical |
-| VFY-M13-003 | 133↔99 legal/accounting/tax switch | OPEN | TT133/TT99 official transition text | Critical |
+| VFY-M13-003 | 133↔99 legal/accounting/tax switch | PARTIAL | TT99 Article 31(3) and original TT133 Articles 2-3/93 checked in A01/A02; amendments, eligibility and approved full conversion remain | Critical |
 | VFY-M13-004 | Opening balance/subledger/cutoff requirements | OPEN | P1 accounting baseline/company policy | Critical |
 | VFY-M13-005 | File format/schema/number/date conventions | OPEN | Source/target technical spec | High |
 | VFY-M13-006 | Parallel-run/tolerance/cutover/rollback thresholds | OPEN | CFO/chief accountant/pilot policy | Critical |
 | VFY-M13-007 | UAT/training/sign-off authority | OPEN | Project/QA/company policy | High |
+
+## 18. Audit A01 - Circular 99 source check
+
+| ID | Topic | Status | Evidence / next action | Risk |
+|---|---|---|---|---|
+| VFY-A01-001 | Complete TT99 Gazette source sequence | CLOSED | Ten consecutive parts 1563+1564 through 1581+1582 supplied under `docs/official_text`; see A01 audit report. | Low |
+| VFY-A01-002 | TT99 effective date and Circular 200 replacement scope | CLOSED | TT99 Articles 31(1)-(2); retain the State-owned-enterprise equitisation exception. | High |
+| VFY-A01-003 | TT99 Article 28 exact software requirements | CLOSED | Article 28(1)(a)-(f) and (2); see citation table and coverage gaps in A01 report. | High |
+| VFY-A01-004 | TT99 account policy and account change conditions | CLOSED | Article 11(2); add all safeguards to BR-GL-006/007 acceptance criteria. | Critical |
+| VFY-A01-005 | TT99 Article 29 conversion details | CLOSED | Article 29(1)-(2); implement enumerated conversions; no universal 200-to-99 map is supplied. | Critical |
+| VFY-A01-006 | TT99 general annual financial-statement filing deadline | PARTIAL | Article 25 confirms 90 days; distinguish annual financial statements from tax returns and verify separate-law exceptions/recipient rules. | Critical |
+| VFY-A01-007 | TT133/2016 eligibility, effective status and regime transition | PARTIAL | Original TT133 text checked in A02; amendments, current status and SME eligibility instrument remain open. | Critical |
+| VFY-A01-008 | Remaining P1 legal source pack | OPEN | Use the point-in-time list in A01 section 5 and source-availability updates in A02 section 4. | Critical |
+
+## 19. Audit A02 - Newly supplied source texts
+
+| ID | Topic | Status | Evidence / next action | Risk |
+|---|---|---|---|---|
+| VFY-A02-001 | Circular 133 original source completeness | CLOSED | Five parts cover consecutive Gazette pairs 1099+1100 through 1107+1108; see A02. Amendments/current status remain separately tracked below. | High |
+| VFY-A02-002 | TT133 amendments, eligibility and current status | OPEN | Supply official amendments/replacements and SME classification basis; do not assume original 2016 text is the full current baseline. | Critical |
+| VFY-A02-003 | Consolidated Accounting Law text | PARTIAL | 41/VBHN-VPQH dated 16 March 2026 is text-searchable; supply delegated implementation rules and separate e-transactions text. | High |
+| VFY-A02-004 | Decree 254 body and article verification | OPEN | Signed PDF is image-only in this workspace; supply text-searchable official copy/OCR with page references. | Critical |
+| VFY-A02-005 | Circular 91 identity and body | OPEN | Signed PDF is image-only; supply searchable official title/body so scope and BRD mapping can be established. | High |
+| VFY-A02-006 | Accounting service eligibility and conflict controls | PARTIAL | Accounting Law Articles 56, 59-61, 67-68 located; implement provider eligibility, contract, professional responsibility and conflict checks; delegated rules remain. | Critical |
+| VFY-A02-007 | Accounting-record retention | PARTIAL | Accounting Law Article 41 periods and archive timing located; implement classes and obtain delegated archive/destruction rules; personal-data rules remain. | Critical |
+| VFY-A02-008 | AML applicability to accounting service firms | OPEN | None of the newly supplied readable texts establishes the AML duties; supply AML law and implementing rules. | Critical |
 
