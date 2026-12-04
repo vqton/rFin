@@ -1,0 +1,190 @@
+# Open items
+
+## OPEN-P0-001
+- **Noi dung:** Ten san pham chinh thuc va ten doanh nghiep dich vu ke toan dang dung BRD.
+- **Trang thai:** CLOSED
+- **Can giai quyet bang:** Thong tin cau hinh project.
+- **Hanh dong hoan tat:** San pham chinh thuc la rFin. Ten doanh nghiep dich vu ke toan van con o muc target va can xac nhan rieng.
+
+## VERIFY-P0-001
+- **Noi dung:** Thong tu 99/2025 va Thong tu 133/2016 chua duoc attach va tham chieu nghiem trong.
+- **Trang thai:** OPEN
+- **Can giai quyet bang:** Ban van ban hanh chinh co ngay hieu luc va phu luc.
+- **Hanh dong tam thoi:** Khong viet requirement khoi luong phap ly chi tiet.
+
+## VERIFY-P0-002
+- **Noi dung:** Ngay hieu luc cua cac regime, quy dinh chuyen doi va cach xu ly giao dich gan moc thay doi chua duoc xac nhan.
+- **Trang thai:** OPEN
+- **Can giai quyet bang:** Van ban phap ly va baseline da xac minh.
+- **Hanh dong tam thoi:** Mieng config theo ngay va tranh hard-code.
+
+## OPEN-P0-003
+- **Noi dung:** Benchmark va danh muc uu tien can xac dinh cho tung module.
+- **Trang thai:** OPEN
+- **Can giai quyet bang:** Tieu chi benchmark va so sach tham khao tu cac san pham/MISA/Fast/Bravo.
+- **Hanh dong tam thoi:** Chi dung benchmark sau khi P1-P2 duoc chap thuan.
+
+## OPEN-P0-001A
+- **Noi dung:** Ten san pham da duoc xac nhan la rFin.
+- **Trang thai:** CLOSED
+- **Can giai quyet bang:** P0 confirmation.
+- **Hanh dong hoan tat:** San pham da duoc thay the bang rFin trong P0.
+
+## 1. Ranked verification backlog P1
+
+| Rank | ID | Risk | [VERIFY] item | Required legal text / evidence | Deliverable blocker |
+|---:|---|---|---|---|---|
+| 1 | VFY-P1-001 | Critical | Regime, effective date and replacement of TT99/2025 va TT133/2016 | Ban hanh chinh, dieu/khoan ap dung, ngay hieu luc, phu luc/account mapping. | Block all accounting module requirements BR-LG-001/002. |
+| 2 | VFY-P1-002 | Critical | VAT and CIT rules with rates, thresholds, tax dates, account and return mappings | Luat/Nghi dinh/Thong tu hien hanh trong baseline, phu luc va effective date. | Block VAT/CIT postings, forms and reconciliation. |
+| 3 | VFY-P1-003 | Critical | E-invoice/e-documents and tax authority status integration scope | Van ban hien hanh ve hoa don dien tu; dinh dang, XML/PDF, chu ky, luu tru va status. | Block P1 evidence and AR/AP invoice posting. |
+| 4 | VFY-P1-004 | Critical | Tax administration deadlines and filing/amendment rules | Luat quan ly thue; quy dinh nop tra so khai; muc phat va han [VERIFY]. | Block tax calendar and submission workflow. |
+| 5 | VFY-P1-005 | Critical | Data protection, cybersecurity and retention scope | Luat du lieu ca nhan; cybersecurity/archiving rules; retention periods. | Block security, audit, access and archival design. |
+| 6 | VFY-P1-006 | High | Foreign contractor tax and special sales tax applicability | Baseline instrument and article for each tax component and effective date. | Block transaction tax determination. |
+| 7 | VFY-P1-007 | High | Payroll/PIT/social insurance rates and caps | Luat va phu luc ngay hieu luc cho PIT, bao hiem, muc dong va khau tru. | Block payroll calculations and GL. |
+| 8 | VFY-P1-008 | High | Fixed asset and FX mapping | Accounting standards/articles, tax rules, effective dates and source of FX. | Block asset/FX modules and close. |
+| 9 | VFY-P1-009 | High | Accounting service business conditions and AML scope | Legal instruments for service conditions, KYC/UBO/recordkeeping/suspicious reporting. | Block onboarding and client risk controls. |
+| 10 | VFY-P1-010 | Medium | Related-party and disclosure obligations | Accounting/tax instruments, applicability and disclosure thresholds. | Block related-party module. |
+| 11 | VFY-P1-011 | Medium | E-signature/e-transaction legal validity | Instrument on certificate, signature, timestamp and verification. | Block e-signature integration. |
+| 12 | VFY-P1-012 | Medium | Historical transition and repealed texts | Danh sach van ban thay the va quy tac chuyen doi, chi dung cho lich su. | Block migration and opening balances. |
+
+## 2. Change calendar for next 18 months
+
+| Period | Change | Confidence / action |
+|---|---|---|
+| 2026-12 to 2027-01 | Baseline freeze: attach TT99/2025, TT133/2016 va cac van ban thay the hien hanh; mo legal register. | [VERIFY] - nang all [VERIFY] only after text confirmation. |
+| 2027-01 to 2027-03 | Confirm VAT/CIT/PIT/insurance/e-invoice effective dates for go-live; xac dinh tax year and regime per company. | [VERIFY] - must align to 01/01/2028. |
+| 2027-03 to 2027-06 | Run gap and mapping: accounting accounts, tax mappings, forms, deadlines and approval controls. | Draft watch items allowed; no production assumptions. |
+| 2027-06 to 2027-09 | Freeze legal configuration version 1.0; prepare straddle-period test cases. | [VERIFY] by CFO and legal advisor. |
+| 2027-09 to 2027-12 | Test mid-year/effective-date changes; verify opening balances and migration. | Must include transaction before/after change date. |
+| 2027-12 to 2028-01 | Dry-run cutover at 01/01/2028; snapshot regime and tax configuration. | [VERIFY] final legal register. |
+| 2028-01 to 2028-03 | Production stabilization and post-go-live compliance review. | Monitor amendments, no silent updates. |
+| 2028-03 to 2028-06 | 18-month horizon ends: perform legal impact review and versioned re-approval. | [VERIFY] all amending instruments. |
+
+## 3. Instrument conflicts
+
+| Conflict ID | Instruments | Conflict to settle | Interim compliant behavior |
+|---|---|---|---|
+| CON-001 | TT99/2025 vs TT133/2016 | Do regimes overlap for a company/year; can both apply, and whether transition rule exists. | Store both candidates and block final posting until regime/period is approved. |
+| CON-002 | Accounting treatment vs tax treatment | CIT/VAT/asset/FX/PIT timing or method differs. | Maintain separate accounting and tax bases; calculate both but do not force tax journal into accounting journal. |
+| CON-003 | Tax date vs accounting recognition date | Varying treatment based on delivery, invoice, payment or accrual. | Snapshot each date and source separately; no fallback hard-coded. |
+| CON-004 | E-invoice status vs GL posting | Invoice may be draft, rejected or adjusted. | Preserve status and block final recognition if baseline disallows it. |
+| CON-005 | Close/lock vs post-amendment event | Events after close alter tax or accounting period. | Require reopen approval and maintain amendment chain. |
+| CON-006 | Personal data retention vs audit archiving | Retention periods and legal hold may conflict. | Apply legal hold, then separate restricted deletion workflow approved by counsel. |
+| CON-007 | AML/KYC vs tenancy isolation | Due diligence evidence may need cross-tenant review. | Keep per-tenant evidence and enforce controlled central review, never bulk cross-client access. |
+
+## 4. P2 open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-P2-001 | Pilot baselines for 10-tenancy capacity, close time and exception rates | OPEN | 3 months of operating data or agreed pilot design | Medium |
+| VFY-P2-002 | ROI financial assumptions: cost, headcount, discount rate, benefit ramp | OPEN | CFO-approved finance model | Medium |
+| VFY-P2-003 | Persona count and role matrix per firm | OPEN | Signoff from firm owner and chief accountant | High |
+| VFY-P2-004 | Legal and tax owner, SLA and change approval authority | OPEN | Named owners and escalation policy | Critical |
+| VFY-P2-005 | On-premise backup, restore, remote support and public exposure policy | OPEN | Infrastructure and security architecture approval | Critical |
+| VFY-P2-006 | Tax officer submission channel and package format | OPEN | P1 baseline text and operational process | High |
+| VFY-P2-007 | Client director approval thresholds and delegated authority | OPEN | Approved policy per tenancy | High |
+| VFY-P2-008 | Capacity and SLA for 10-client staff workload | OPEN | Pilot workload model and staffing plan | Medium |
+
+## 5. M01 GL open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M01-001 | TT99/2025 and TT133/2016 effective articles, clauses and mapping | OPEN | Official legal text and effective-date baseline | Critical |
+| VFY-M01-002 | Circular 99 internal accounting policy document for account/policy changes | OPEN | Exact document name, article and clause | Critical |
+| VFY-M01-003 | Chart of accounts and custom-account control | OPEN | Approved chart packages for TT99 and TT133 | Critical |
+| VFY-M01-004 | Fiscal year and period configuration | OPEN | Legal/company policy | High |
+| VFY-M01-005 | Foreign-currency accounting and translation to VND | OPEN | Accounting and tax instruments | Critical |
+| VFY-M01-006 | FX source/rate/timing and period-end treatment | OPEN | Approved source and tax treatment | Critical |
+| VFY-M01-007 | GL-to-VAT/CIT mapping and return schedules | OPEN | P1 baseline, forms and effective date | High |
+| VFY-M01-008 | Printed forms, accounting books and voucher numbering | OPEN | Official forms and numbering policy | High |
+| VFY-M01-009 | Allocation residual and rounding | OPEN | Chief accountant-approved policy | Medium |
+| VFY-M01-010 | Intercompany elimination scope | OPEN | CFO policy and reporting scope | High |
+
+## 6. M02 CASH open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M02-001 | VND 5,000,000 threshold legal article, clause, effective date and inclusivity | OPEN | Official baseline instrument/amendments | Critical |
+| VFY-M02-002 | Same-day aggregation scope and counterparty grouping | OPEN | Official text and approved tax memo | Critical |
+| VFY-M02-003 | Deferred payment and later cash tax adjustment | OPEN | Accounting/tax instrument and worked examples | Critical |
+| VFY-M02-004 | Foreign currency, FX source/rate and VND translation | OPEN | P1 BR-LG-017 instrument | Critical |
+| VFY-M02-005 | Circular 99/133 account mappings | OPEN | Approved chart package | Critical |
+| VFY-M02-006 | Statement formats, matching keys and auto-match threshold | OPEN | Bank capability and system policy | High |
+| VFY-M02-007 | Negative-cash, advance and cash-count policies | OPEN | Chief accountant/CFO policy | High |
+| VFY-M02-008 | Loan interest, day count and rounding | OPEN | Contract law and company policy | High |
+| VFY-M02-009 | Voucher, ledger, book and printed-form formats | OPEN | Official forms and company template | High |
+
+## 7. M03 AP open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M03-001 | XML schema, signature, seller status and authority interface | OPEN | E-invoice baseline and technical format | Critical |
+| VFY-M03-002 | Duplicate invoice key and amendment/replacement rules | OPEN | P1 legal text | Critical |
+| VFY-M03-003 | Three-way match tolerances and approval thresholds | OPEN | Chief accountant/CFO policy | High |
+| VFY-M03-004 | Goods-in-transit recognition | OPEN | Accounting/tax instruments | Critical |
+| VFY-M03-005 | Landed cost, customs duty/import VAT and FX | OPEN | Customs/tax/FX baseline | Critical |
+| VFY-M03-006 | FCT method, components and rates | OPEN | P1 BR-LG-013 official text | Critical |
+| VFY-M03-007 | Purchases-without-invoice recognition/schedule | OPEN | P1 tax/accounting text | Critical |
+| VFY-M03-008 | Input VAT deductibility and split/non-deductible treatment | OPEN | P1 BR-LG-009 official text | Critical |
+| VFY-M03-009 | TT99/TT133 AP account mappings | OPEN | Approved chart package | Critical |
+| VFY-M03-010 | Supplier aging, return and printed forms | OPEN | Company policy and official forms | High |
+
+## 8. M04 AR open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M04-001 | Decree 254/2026 articles, clauses, effective date and transition | OPEN | Official text and implementation guidance | Critical |
+| VFY-M04-002 | Output invoice timing and issuance deadline | OPEN | Decree 254/2026 and approved examples | Critical |
+| VFY-M04-003 | Invoice types, symbols and cash-register requirements | OPEN | Official/authority/provider baseline | Critical |
+| VFY-M04-004 | Adjustment/replacement/error notice process | OPEN | Decree 254/2026 and provider rules | Critical |
+| VFY-M04-005 | Revenue recognition vs invoice/VAT timing | OPEN | Accounting/VAT instruments | Critical |
+| VFY-M04-006 | Agency sales principal/agent treatment | OPEN | Contract/tax/accounting baseline | Critical |
+| VFY-M04-007 | Deposit recognition/application and VAT timing | OPEN | Accounting/tax baseline | High |
+| VFY-M04-008 | Credit limit, aging bands and approval thresholds | OPEN | CFO/chief accountant policy | High |
+| VFY-M04-009 | Doubtful debt provision criteria/rates/tax treatment | OPEN | P1 BR-LG-010 and approved policy | Critical |
+| VFY-M04-010 | Provider retry/idempotency and printed output forms | OPEN | Provider technical and output specs | High |
+| VFY-M04-011 | TT99/TT133 AR mappings | OPEN | Approved chart package | Critical |
+
+## 9. M05 INV open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M05-001 | Inventory valuation and accounting/tax regime | OPEN | Official accounting/tax baseline | Critical |
+| VFY-M05-002 | Costing methods and effective-date policy | OPEN | Company policy + accounting instrument | Critical |
+| VFY-M05-003 | TT99/TT133 inventory and provision account mappings | OPEN | Approved chart package | Critical |
+| VFY-M05-004 | MWA/PWA rounding and residual policy | OPEN | Chief accountant policy | High |
+| VFY-M05-005 | Backdated recalculation and GL adjustment | OPEN | Accounting/tax policy | Critical |
+| VFY-M05-006 | Negative-stock and count-variance approval thresholds | OPEN | CFO/internal control policy | High |
+| VFY-M05-007 | Consignment ownership and tax recognition | OPEN | Contract/accounting/tax text | Critical |
+| VFY-M05-008 | Promotion/internal-use VAT/CIT treatment | OPEN | P1 tax baseline | Critical |
+| VFY-M05-009 | NRV provision criteria/deductibility | OPEN | P1 accounting/tax text | Critical |
+| VFY-M05-010 | Lot/serial and inventory forms | OPEN | Company policy and official forms | High |
+
+## 10. M06 FA open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M06-001 | Governing depreciation circular number/article/clause/effective date | OPEN | Official depreciation circular | Critical |
+| VFY-M06-002 | Accounting-versus-tax useful life/depreciable limit/method | OPEN | Circular/accounting/tax baseline | Critical |
+| VFY-M06-003 | Capitalisation criteria/CIP ready-for-use | OPEN | Official accounting instrument | Critical |
+| VFY-M06-004 | TT99/TT133 fixed asset account mappings | OPEN | Approved chart package | Critical |
+| VFY-M06-005 | Depreciation proration, rounding and residual value | OPEN | Official text/company policy | High |
+| VFY-M06-006 | Revaluation, impairment and disposal | OPEN | Accounting/tax baseline | High |
+| VFY-M06-007 | Lease, investment property and biological asset applicability | OPEN | Accounting/tax baseline/tenant profile | High |
+| VFY-M06-008 | Tools/prepaid allocation and VAT/CIT | OPEN | Accounting/tax/company policy | High |
+| VFY-M06-009 | Asset count/disposal authority and printed forms | OPEN | Company policy/official forms | High |
+
+## 11. M07 PAY open items
+
+| ID | Topic | Status | Required decision/evidence | Risk |
+|---|---|---|---|---|
+| VFY-M07-001 | PIT resident/non-resident brackets/deductions/effective date | OPEN | PIT official text and amendments | Critical |
+| VFY-M07-002 | Insurance/union rates/caps/effective date | OPEN | Insurance/union official text | Critical |
+| VFY-M07-003 | Dependant/exempt income evidence and limits | OPEN | PIT official text and evidence rules | Critical |
+| VFY-M07-004 | PIT finalisation/withholding forms | OPEN | Tax/official form baseline | Critical |
+| VFY-M07-005 | Gross/net rounding and insurance base rules | OPEN | CFO/payroll policy + legal baseline | High |
+| VFY-M07-006 | TT99/TT133 payroll account mappings | OPEN | Approved chart package | Critical |
+| VFY-M07-007 | Bank file format/security and timekeeping import | OPEN | Bank/provider/HR technical specs | High |
+| VFY-M07-008 | Employee PII minimisation, encryption and retention | OPEN | P1 BR-LG-020/021 approved text | Critical |
+| VFY-M07-009 | Payslip/finalisation/insurance printed forms | OPEN | Official forms and company template | High |
+

@@ -1,0 +1,26 @@
+# BRD Status
+
+| File | Step | Version | Date | Status |
+|---|---|---:|---|---|
+| docs/brd/00-context.md | P0 | 0.2 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | P0 | 0.2 | 2026-12-04 | Draft |
+| docs/brd/STATUS.md | P0 | 0.1 | 2026-12-04 | Draft |
+| docs/brd/01-legal-matrix.md | P1 | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | P1 | 0.1 | 2026-12-04 | Draft |
+| docs/brd/02-foundation.md | P2 | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | P2 | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M01-gl.md | M01 GL | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M01 GL | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M02-cash.md | M02 CASH | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M02 CASH | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M03-ap.md | M03 AP | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M03 AP | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M04-ar.md | M04 AR | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M04 AR | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M05-inv.md | M05 Inventory | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M05 Inventory | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M06-fa.md | M06 Fixed Assets | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M06 Fixed Assets | 0.1 | 2026-12-04 | Draft |
+| docs/brd/modules/M07-pay.md | M07 Payroll | 0.1 | 2026-12-04 | Draft |
+| docs/brd/open-items.md | M07 Payroll | 0.1 | 2026-12-04 | Draft |
+
